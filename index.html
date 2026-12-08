@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MediGo – Admin Dashboard</title>
+    <link rel="stylesheet" href="Admin Dashboard/style/main.css" />
+  </head>
+  <body>
+    <aside class="side">
+      <div class="brand">
+        <span class="logo">+</span>
+        <div>
+          <b>MediGo</b><small>Admin<br />Portal</small>
+        </div>
+      </div>
+      <nav id="nav">
+        <a href="products/home.html">🏠 Home</a>
+        <a class="on">▦ Dashboard</a>
+        <a href="Body/body.html">🛍 Orders</a>
+        <a href="Products/products.html">💊 Products</a>
+        <a>👥 Customers</a>
+        <a>🏷 Offers</a>
+        <a>📊 Reports</a>
+        <a>⚙ Settings</a>
+      </nav>
+      <div class="me">
+        <span class="av" id="meAv"></span>
+        <div><b id="meName"></b><small id="meRole"></small></div>
+      </div>
+    </aside>
+    <main>
+      <header class="top">
+        <div>
+          <h1>Admin Dashboard</h1>
+          <p>Overview of MediGo pharmacy operations</p>
+        </div>
+        <input
+          id="q"
+          type="search"
+          placeholder="Search orders, medicines, or customers..."
+        />
+        <span class="av big" id="topAv"></span>
+      </header>
+      <section class="kpis" id="kpis"></section>
+      <section class="row r1">
+        <div class="card">
+          <div class="hd">
+            <div>
+              <h2>Revenue (Last 30 Days)</h2>
+              <p>Daily pharmacy sales performance in EGP</p>
+            </div>
+            <span class="pill" id="peak"></span>
+          </div>
+          <div id="line"></div>
+        </div>
+        <div class="card">
+          <div class="hd">
+            <div>
+              <h2>Orders by Payment Method</h2>
+              <p>Share of all sales invoices</p>
+            </div>
+          </div>
+          <div id="donut"></div>
+          <div class="legend" id="legend"></div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="hd">
+          <div>
+            <h2>Top-Selling Products</h2>
+            <p>Most sold medicines & essentials</p>
+          </div>
+          <span class="pill">Units Sold</span>
+        </div>
+        <div id="top"></div>
+      </section>
+      <section class="row r2">
+        <div class="card">
+          <div class="hd">
+            <div>
+              <h2>Recent orders</h2>
+              <p>Latest sales invoices</p>
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Items</th>
+                <th>Total (EGP)</th>
+                <th>Status</th>
+                <th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="orders"></tbody>
+          </table>
+        </div>
+        <div class="card">
+          <div class="hd">
+            <div>
+              <h2>Low stock alerts</h2>
+              <p>Reorder soon to avoid stockouts</p>
+            </div>
+          </div>
+          <div id="low"></div>
+        </div>
+      </section>
+    </main>
+    <div class="toast" id="toast"></div>
+    <script src="Admin Dashboard/js/main.js"></script>
+  </body>
+</html>

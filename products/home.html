@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediGo</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home" data-cart="2">
+<div class="admin-layout">
+  <aside class="admin-sidebar" aria-label="Admin Navigation">
+    <div class="sidebar-brand">
+      <div class="sidebar-logo">+</div>
+      <div class="sidebar-brand-text">
+        <strong>MediGo</strong>
+        <span>Admin<br>Portal</span>
+      </div>
+    </div>
+
+    <nav class="sidebar-nav">
+      <a href="../products/home.html" class="sidebar-link active">
+        <span class="sidebar-icon" aria-hidden="true">🏠 </span>
+        <span>Home</span>
+      </a>
+      <a href="../index.html" class="sidebar-link ">
+        <span class="sidebar-icon" aria-hidden="true">▦</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="../Body/body.html" class="sidebar-link">
+        <span class="sidebar-icon" aria-hidden="true">🛍</span>
+        <span>Orders</span>
+      </a>
+      <a href="products.html" class="sidebar-link">
+        <span class="sidebar-icon" aria-hidden="true">💊</span>
+        <span>Products</span>
+      </a>
+
+      <a href="#" class="sidebar-link">
+        <span class="sidebar-icon" aria-hidden="true">👥</span>
+        <span>Customers</span>
+      </a>
+      <a href="#" class="sidebar-link">
+        <span class="sidebar-icon" aria-hidden="true">🏷</span>
+        <span>Offers</span>
+      </a>
+      <a href="#" class="sidebar-link">
+        <span class="sidebar-icon" aria-hidden="true">📊</span>
+        <span>Reports</span>
+      </a>
+      <a href="#" class="sidebar-link">
+        <span class="sidebar-icon" aria-hidden="true">⚙️</span>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-profile">
+      <div class="profile-avatar">AM</div>
+      <div class="profile-info">
+        <strong>Dr. Ahmed<br>Mahmoud</strong>
+        <span>Pharmacist</span>
+      </div>
+    </div>
+  </aside>
+
+  <div class="admin-content">
+    <header>
+      <div class="wrap nav">
+        <a class="logo" href="home.html"><i data-i="medkit"></i>MediGo</a>
+        <label class="search"><span data-i="search"></span><input class="js-search" type="search" placeholder="Search medicines, vitamins, or symptoms..."></label>
+        <div class="right">
+          <span class="deliver"><span data-i="pin"></span> Deliver to: Maadi, Cairo</span>
+          <button class="ib" aria-label="Notifications" data-i="bell"><span class="dot"></span></button>
+          <a class="ib" href="products.html" aria-label="Cart" data-i="cart"><span class="badge" id="cartBadge">2</span></a>
+          <span class="avatar">AM</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section class="hero">
+        <div>
+          <span class="pill"><span data-i="shield"></span> Licensed Pharmacy • 30-Min Express</span>
+          <h1>Medicine at your door in 30 minutes</h1>
+          <p>Pharmacist-verified medicines &amp; wellness essentials delivered fast. Feeling better soon!</p>
+          <a class="btn" href="products.html">Shop Medicines <span data-i="arrow"></span></a>
+        </div>
+        <div class="hero-art">
+          <small class="hero-tag">Home</small>
+          <svg class="hero-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/></svg>
+          <b>Welcome to MediGo!</b><span>Your health companion</span>
+        </div>
+      </section>
+
+      <div class="sec"><h2>Categories</h2><a href="products.html">View all</a></div>
+      <div class="cats" id="cats"></div>
+
+      <div class="sec"><h2>Today's Offers</h2><span>Limited-time savings</span></div>
+      <div class="g4" id="offers"></div>
+
+      <div class="sec"><h2>Popular Medicines</h2><span>Verified by pharmacists</span></div>
+      <div class="g4" id="popular"></div>
+
+      <section class="rxbar">
+        <span class="ico" data-i="file"></span>
+        <div><h3>Upload your prescription</h3><p>Snap a photo of your prescription for fast pharmacist verification and doorstep delivery.</p></div>
+        <button class="btn"><span data-i="upload"></span> Upload Prescription</button>
+      </section>
+
+      <section class="trust">
+        <div class="tr"><span class="ico" data-i="shield"></span><div><h4>Licensed</h4><p>Licensed pharmacy – verified by pharmacists</p></div></div>
+        <div class="tr"><span class="ico" data-i="truck"></span><div><h4>Fast delivery</h4><p>30-minute express delivery across Cairo &amp; Giza</p></div></div>
+        <div class="tr"><span class="ico" data-i="lock"></span><div><h4>Secure payment</h4><p>Encrypted online checkout &amp; cash on delivery</p></div></div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <div class="foot-top"><a class="logo" href="home.html">MediGo</a>
+          <nav><a href="#">Categories</a><a href="#">Customer Care</a><a href="#">Legal &amp; Licensing</a><a href="#">Support</a></nav></div>
+        <p>© 2025 MediGo. Licensed pharmacy – verified by pharmacists. Feeling better soon!</p>
+      </div>
+    </footer>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="home.js"></script>
+</body>
+</html>

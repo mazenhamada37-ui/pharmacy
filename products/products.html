@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pharmacy Products - MediGo</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-page="products" data-cart="3">
+    <div class="admin-layout">
+      <aside class="admin-sidebar" aria-label="Admin Navigation">
+        <div class="sidebar-brand">
+          <div class="sidebar-logo">+</div>
+          <div class="sidebar-brand-text">
+            <strong>MediGo</strong>
+            <span>Admin<br />Portal</span>
+          </div>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a href="home.html" class="sidebar-link ">
+            <span class="sidebar-icon" aria-hidden="true">🏠 </span>
+            <span>Home</span>
+          </a>
+          <a href="../index.html" class="sidebar-link">
+            <span class="sidebar-icon" aria-hidden="true">▦</span>
+            <span>Dashboard</span>
+          </a>
+          <a href="../Body/body.html" class="sidebar-link">
+            <span class="sidebar-icon" aria-hidden="true">🛍</span>
+            <span>Orders</span>
+          </a>
+          <a href="products.html" class="sidebar-link active">
+            <span class="sidebar-icon" aria-hidden="true">💊</span>
+            <span>Products</span>
+          </a>
+          <a href="#customers" class="sidebar-link">
+            <span class="sidebar-icon" aria-hidden="true">👥</span>
+            <span>Customers</span>
+          </a>
+          <a href="#offers" class="sidebar-link">
+            <span class="sidebar-icon" aria-hidden="true">🏷</span>
+            <span>Offers</span>
+          </a>
+          <a href="#reports" class="sidebar-link">
+            <span class="sidebar-icon" aria-hidden="true">📊</span>
+            <span>Reports</span>
+          </a>
+          <a href="#settings.html" class="sidebar-link">
+            <span class="sidebar-icon" aria-hidden="true">⚙️</span>
+            <span>Settings</span>
+          </a>
+        </nav>
+
+        <div class="sidebar-profile">
+          <div class="profile-avatar">AM</div>
+          <div class="profile-info">
+            <strong>Dr. Ahmed<br />Mahmoud</strong>
+            <span>Pharmacist</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="admin-content">
+        <header>
+          <div class="wrap nav">
+            <a class="logo" href="index.html"><i data-i="medkit"></i>MediGo</a>
+            <label class="search"
+              ><span data-i="search"></span
+              ><input
+                class="js-search"
+                type="search"
+                placeholder="Search medicines, vitamins, or symptoms..."
+            /></label>
+            <div class="right">
+              <button class="ib" aria-label="Notifications" data-i="bell">
+                <span class="dot"></span>
+              </button>
+              <a class="ib" href="products.html" aria-label="Cart" data-i="cart"
+                ><span class="badge" id="cartBadge">3</span></a
+              >
+              <span class="avatar">AM</span>
+            </div>
+          </div>
+        </header>
+
+        <main class="wrap">
+          <div class="ptitle">
+            <div>
+              <h1>Pharmacy Products</h1>
+              <p>
+                Browse verified OTC medications, vitamins, and prescription
+                essentials.
+              </p>
+            </div>
+            <div class="lic">
+              <span data-i="shield"></span> Licensed pharmacy – verified by
+              pharmacists
+            </div>
+          </div>
+
+          <div class="toolbar">
+            <label class="search"
+              ><span data-i="search"></span
+              ><input
+                class="js-search"
+                type="search"
+                placeholder="Search medicines, vitamins, or brands..."
+            /></label>
+            <span class="count" id="count"></span>
+            <select class="sort" id="sort" aria-label="Sort">
+              <option value="pop">Sort by: Popularity</option>
+              <option value="lo">Sort by: Price, low to high</option>
+              <option value="hi">Sort by: Price, high to low</option>
+              <option value="az">Sort by: Name</option>
+            </select>
+            <div class="views">
+              <button
+                class="on"
+                id="viewGrid"
+                aria-label="Grid view"
+                data-i="grid"
+              ></button>
+              <button
+                id="viewList"
+                aria-label="List view"
+                data-i="list"
+              ></button>
+            </div>
+          </div>
+
+          <div class="layout">
+            <aside class="filters">
+              <div class="fh">
+                <b>Filters</b><button id="clear">Clear all filters</button>
+              </div>
+              <div class="fg">
+                <h4>Categories</h4>
+                <div id="catList"></div>
+              </div>
+              <div class="fg">
+                <div class="ph-row">
+                  <h4>Price Range</h4>
+                  <span id="maxLabel">Up to EGP 500</span>
+                </div>
+                <input
+                  type="range"
+                  id="price"
+                  min="20"
+                  max="1000"
+                  step="10"
+                  value="500"
+                  aria-label="Maximum price"
+                />
+                <div class="rng"><span>EGP 20</span><span>EGP 1,000</span></div>
+              </div>
+              <div class="fg">
+                <h4>Brands</h4>
+                <div id="brandList"></div>
+              </div>
+              <div class="fg">
+                <label class="tg"
+                  >Prescription required
+                  <input type="checkbox" class="sw" id="rx"
+                /></label>
+                <label class="tg"
+                  >In stock only
+                  <input type="checkbox" class="sw" id="stockOnly" checked
+                /></label>
+              </div>
+              <div class="fg">
+                <h4>Customer Rating</h4>
+                <label class="ck"
+                  ><input type="radio" name="rate" />4★ &amp; up</label
+                >
+                <label class="ck"
+                  ><input type="radio" name="rate" />3★ &amp; up</label
+                >
+              </div>
+            </aside>
+
+            <section>
+              <div class="chips" id="chips"></div>
+              <div class="grid" id="grid"></div>
+              <nav class="pager" id="pager" aria-label="Pagination"></nav>
+            </section>
+          </div>
+        </main>
+
+        <footer>
+          <div class="wrap">
+            <div class="foot-top">
+              <a class="logo" href="index.html"
+                ><i data-i="medkit"></i>MediGo</a
+              >
+              <nav>
+                <a href="#">Categories</a><a href="#">Customer Care</a
+                ><a href="#">Legal &amp; Licensing</a><a href="#">Support</a>
+              </nav>
+            </div>
+            <p>
+              © 2025 MediGo. Licensed pharmacy – verified by pharmacists.
+              Feeling better soon!
+            </p>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="home.js"></script>
+  </body>
+</html>
